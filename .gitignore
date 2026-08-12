@@ -5,3 +5,5 @@ __pycache__/
 .DS_Store
 logs/*.log
 *.log
+logs/*.txt
+scored_customers.csv
