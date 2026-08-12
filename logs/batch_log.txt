@@ -1,3 +1,0 @@
-2026-08-12 09:45:19,291 | INFO | Total requests: 100
-2026-08-12 09:45:19,292 | INFO | Failed predictions: 0
-2026-08-12 09:45:19,292 | INFO | Average churn probability: 0.2630
